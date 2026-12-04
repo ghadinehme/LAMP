@@ -179,16 +179,29 @@ python siren/experiment_scripts/interpolate_weights.py \
 
 ---
 
+## More from this line of work
+
+| Project | Links |
+|---|---|
+| 🤖 **[RoboBuilder](https://github.com/ghadinehme/RoboBuilder)**: coding agents design robots that are built and tested in the real world | [project page](https://ghadinehme.com/robobuilder.github.io/) |
+| 📐 **[StepCAD](https://github.com/ghadinehme/StepCAD)** (NeurIPS 2026): mesh → editable CAD with an LLM policy + tree search | [project page](https://ghadinehme.com/stepcad.github.io/) |
+| 🎬 **[VideoCAD](https://github.com/ghadinehme/VideoCAD)** (NeurIPS 2025): learning CAD UI interactions from 41K+ videos | [project page](https://ghadinehme.com/videocad.github.io/) |
+| 🔧 **[CADFit](https://github.com/ghadinehme/CADFit)** (ICML 2026): precise mesh → CAD with hybrid optimization | [project page](https://ghadinehme.com/cadfit.github.io/) |
+
+Follow updates: [ghadinehme.com](https://ghadinehme.com) · [X @GhadiNehme123](https://x.com/GhadiNehme123) · [LinkedIn](https://www.linkedin.com/in/ghadi-nehme/)
+
+---
+
 ## Citation
 
 If you find our work helpful, please consider citing:
 
 ```bibtex
-@article{nehme2025lamp,
+@inproceedings{nehme2025lamp,
   title={LAMP: Data-Efficient Linear Affine Weight-Space Models for Parameter-Controlled 3D Shape Generation and Extrapolation},
   author={Nehme, Ghadi and Zhang, Yanxia and Shu, Dule and Klenk, Matt and Ahmed, Faez},
-  journal={arXiv preprint arXiv:2510.22491},
-  year={2025}
+  booktitle={Proceedings of the 43rd International Conference on Machine Learning (ICML)},
+  year={2026}
 }
 ```
 
